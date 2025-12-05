@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>AMRA GREENTECH — Fixing Phones, Powering Innovation</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="AMRA GREENTECH — Phone repair, mobile spares & future drone production. Lucky Summer, Nairobi.">
+  <style>
+    :root{
+      --green:#00e676;
+      --neon:#00ff7a;
+      --accent:#ffd600;
+      --bg:#070707;
+      --muted:#cfeee0;
+      --card: rgba(255,255,255,0.03);
+    }
+    *{box-sizing:border-box;margin:0;padding:0;font-family:Inter, Arial, sans-serif}
+    html{scroll-behavior:smooth}
+    body{background:linear-gradient(180deg,#313331,#02160b);color:#fff;line-height:1.45}
+    .container{max-width:1100px;margin:0 auto;padding:22px}
+    header{position:sticky;top:0;background:#0008;backdrop-filter:blur(10px);z-index:99}
+    .header{display:flex;justify-content:space-between;align-items:center;padding:12px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:60px;height:60px;border-radius:12px;background:linear-gradient(135deg,var(--green),#009b5c);display:flex;align-items:center;justify-content:center;font-weight:900;color:#001}
+    .site-title{font-size:18px;font-weight:900}
+    nav a{color:#fff;text-decoration:none;margin-left:14px;padding:8px 10px;border-radius:8px;font-weight:700}
+    nav a:hover{background:rgba(255,255,255,0.07)}
+    section{margin-top:40px}
+    h1,h2{text-transform:uppercase;letter-spacing:0.5px}
+    .hero{display:grid;grid-template-columns:1fr 400px;gap:20px;align-items:center;padding:22px;background:linear-gradient(90deg, rgba(0,230,118,0.04), rgba(0,0,0,0.02));border-radius:12px}
+    .hero h1{color:var(--neon);font-size:38px;margin-bottom:10px}
+    .hero p{color:var(--muted);margin-bottom:14px}
+    .btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:800;text-decoration:none}
+    .btn-primary{background:var(--green);color:#001;margin-right:10px}
+    .btn-secondary{background:var(--accent);color:#000}
+    .card{background:var(--card);padding:16px;border-radius:12px;margin-top:18px}
+    .services-grid{display:grid;grid-template-rows:repeat(auto-fit,minmax(22px,1fr));gap:12px;margin-top:12px}
+    .service{padding:14px;border-radius:10px;background:linear-gradient(135deg, rgba(0,230,118,0.04), rgba(255,214,10,0.02));font-weight:800;text-align:center}
+    .shop-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin-top:12px}
+    .shop-item{display:flex;gap:12px;align-items:center;padding:12px;border-radius:10px;background:rgba(255,255,255,0.02)}
+    .item-img{width:84px;height:84px;border-radius:8px;background:linear-gradient(180deg,#002200,#001100);display:flex;align-items:center;justify-content:center;font-weight:900}
+    .gallery-grid{display:grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin-top:12px}
+    .gallery-grid img{width:800px;height;90px;object-fit:cover;border-radius:8px}
+    form input,form select,form textarea{width:100%;padding:10px;border-radius:8px;border:none;background:rgba(255,255,255,0.04);color:#fff;margin-top:8px}
+    form button{background:var(--green);color:#001;padding:10px 14px;border-radius:8px;border:none;font-weight:800;cursor:pointer;margin-top:8px}
+    .footer{margin-top:40px;padding:16px;border-top:1px solid rgba(255,255,255,0.04);text-align:center;color:var(--muted)}
+    .fab{position:fixed;right:18px;bottom:18px;background:linear-gradient(90deg,#25d366,#00b894);width:64px;height:64px;border-radius:999px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,0.4);z-index:999}
+    .fab img{width:36px;height:36px}
+    @media(max-width:900px){.hero{grid-template-columns:1fr}.hero h1{font-size:32px}}
+  </style>
+</head>
+
+<body>
+<header class="container header">
+  <div class="brand">
+    <div class="logo">AG</div>
+    <div>
+      <div class="site-title">AMRA GREENTECH</div>
+      <div style="font-size:12px;color:var(--muted)">Fixing Phones, Powering Innovation</div>
+    </div>
+  </div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#shop">Shop</a>
+    <a href="#book">Book Repair</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main class="container">
+
+  <!-- HOME -->
+  <section id="home" class="hero">
+    <div>
+      <h1>AMRA GREENTECH</h1>
+      <p>Smart Devices • Phone Repairs • Mobile Spares • Drone Innovation (coming soon)</p>
+      <a class="btn btn-primary" href="#book">Book Repair</a>
+      <a class="btn btn-secondary" href="#shop">Shop Spares</a>
+      <div class="card" style="margin-top:14px">
+        <strong>Why choose us?</strong>
+        <p style="color:var(--muted)">Expert fundis • Genuine parts • Fast service • Warranty on repairs</p>
+      </div>
+    </div>
+
+    <div style="display:flex;align-items:center;justify-content:center">
+      <div style="width:100%;max-width:380px;height:300px;border-radius:10px;background-image:url('https://images.unsplash.com/photo-1511707171634-5f897ff02aa9');background-size:cover;background-position:center;box-shadow:0 12px 30px rgba(0,0,0,0.6)"></div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="card">
+    <h2 style="color:var(--neon)">Services</h2>
+    <div class="services-grid">
+      <div class="service">Screen Replacement<br><small style="color:var(--muted)">From KSh 900</small></div>
+      <div class="service">Battery Replacement<br><small style="color:var(--muted)">From KSh 600</small></div>
+      <div class="service">Charging Port Repair<br><small style="color:var(--muted)">From KSh 500</small></div>
+      <div class="service">Camera / Speaker / Mic Fix</div>
+      <div class="service">Software / Unlocking</div>
+      <div class="service">Web development</div>
+      <div class="service">IoT Services\Innovation</div>
+      <div class="service">Drone R&D — Coming Soon</div>
+    </div>
+  </section>
+
+  <!-- SHOP -->
+  <section id="shop" class="card">
+    <h2 style="color:var(--neon)">Shop</h2>
+    <p style="color:var(--muted)">Buy spares & accessories. Order via WhatsApp.</p>
+
+    <div class="shop-list">
+      <div class="shop-item">
+        <div class="item-img">LCD</div>
+        <div>
+          <strong>LCD Screens (Major Models)</strong>
+          <div style="color:var(--muted)">KSh 1,500–3,500 • Wholesale available</div>
+          <div style="margin-top:8px">
+            <a class="btn btn-primary" href="https://wa.me/254740957142?text=I%20want%20to%20order%20LCD%20screens" target="_blank">Order via WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="shop-item">
+        <div class="item-img">BAT</div>
+        <div>
+          <strong>Batteries & Charging Ports</strong>
+          <div style="color:var(--muted)">KSh 600–1,700</div>
+          <div style="margin-top:8px">
+            <a class="btn btn-primary" href="https://wa.me/254740957142?text=I%20want%20to%20order%20batteries" target="_blank">Order via WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:12px">
+      <strong>Payment</strong>
+      <p style="color:var(--muted)">M-Pesa number: <strong>0740957142</strong>. Send proof on WhatsApp after payment.</p>
+    </div>
+  </section>
+
+  <!-- BOOK REPAIR -->
+  <section id="book" class="card">
+    <h2 style="color:var(--neon)">Book a Repair</h2>
+    <p style="color:var(--muted)">Fill your details — we'll receive your request directly on WhatsApp.</p>
+
+    <form id="bookingForm">
+      <input id="name" placeholder="Full name" required>
+      <input id="phone" placeholder="Phone number (07...)" required>
+      <input id="device" placeholder="Device model (e.g., Infinix Hot 12)" required>
+
+      <select id="issue" required>
+        <option value="">Select issue</option>
+        <option>Screen Replacement</option>
+        <option>Battery Replacement</option>
+        <option>Charging Port</option>
+        <option>Software / Unlock</option>
+        <option>Camera / Speaker</option>
+        <option>Other</option>
+      </select>
+
+      <textarea id="details" rows="4" placeholder="Short description (optional)"></textarea>
+
+      <button type="submit">Send Booking via WhatsApp</button>
+    </form>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="card">
+    <h2 style="color:var(--neon)">Gallery</h2>
+    <div class="gallery-grid">
+      <img src=	"https://www.trustedreviews.com/wp-content/uploads/sites/7/2023/09/nokia-c32-camera-820x461.jpg">
+      <img src="	https://www.watzelectronix.com/wp-content/uploads/2024/02/Workbench-1024x768.jpg">
+      <img src="	https://i.ytimg.com/vi/eujohvuT97c/hq720.jpg?sqp=-…ADIQj0AgKJD&rs=AOn4CLBIrJINw3dF1o5mCTkWlofZ_BzO8w">
+      <img src=	"	https://i.ebayimg.com/images/g/AYAAAOSwEhRi0PDj/s-l400.jpg">
+      <img src="https://mobilelizardstore.com/wp-content/uploads/2024/07/IMG_5341.jpg">
+      <img src="https://cdn.wccftech.com/wp-content/uploads/2023/04/Galaxy-S24-1456x892.jpg">
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="card">
+    <h2 style="color:var(--neon)">Contact</h2>
+    <p><strong>Location:</strong> Lucky Summer, Nairobi</p>
+    <p><strong>Phone / WhatsApp:</strong> <a href="https://wa.me/254740957142" style="color:var(--neon)">0740 957 142</a></p>
+    <p><strong>M-Pesa Number:</strong> 0740957142</p>
+    <p><strong>Business Hours:</strong> Mon–Sat • 8:00 AM – 8:00 PM</p>
+  </section>
+
+</main>
+
+<footer class="footer">© 2025 AMRA GREENTECH — Lucky Summer, Nairobi • 0740957142</footer>
+
+<a class="fab" href="https://wa.me/254740957142" target="_blank">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg">
+</a>
+
+<!-- FIXED WHATSAPP BOOKING SCRIPT -->
+<script>
+document.getElementById('bookingForm').addEventListener('submit', function(e){
+  e.preventDefault();
+
+  const name   = encodeURIComponent(document.getElementById('name').value);
+  const phone  = encodeURIComponent(document.getElementById('phone').value);
+  const device = encodeURIComponent(document.getElementById('device').value);
+  const issue  = encodeURIComponent(document.getElementById('issue').value);
+  const details = encodeURIComponent(document.getElementById('details').value);
+
+  const msg =
+    `Hello Amra Greentech,%0A` +
+    `I'd like to book a repair.%0A%0A` +
+    `Name: ${name}%0A` +
+    `Phone: ${phone}%0A` +
+    `Device: ${device}%0A` +
+    `Issue: ${issue}%0A` +
+    `Details: ${details}`;
+
+  window.open(`https://wa.me/254740957142?text=${msg}`, '_blank');
+});
+</script>
+
+</body>
+</html>
